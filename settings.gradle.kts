@@ -43,5 +43,11 @@ rootProject.name = "PekRadar"
 
 include(":app")
 
+// Core
+include(":core:sky")
+
+// Code of others, copied because it cannot be downloaded as a library
+include(":third-party:astronomy")
+
 // Shared with other Pek apps, from the repository pek-platform
 apply(from = "pek-platform/modules.settings.gradle.kts")
