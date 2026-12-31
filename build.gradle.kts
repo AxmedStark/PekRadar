@@ -14,3 +14,14 @@ plugins {
     // Format, detekt and test coverage of the whole repo.
     alias(libs.plugins.pek.checks)
 }
+
+// Not our code, so its lines do not count.
+kover {
+    reports {
+        filters {
+            excludes {
+                packages("io.github.cosinekitty.astronomy")
+            }
+        }
+    }
+}

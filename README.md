@@ -57,3 +57,6 @@ all tests, and builds the debug and the release app.
 
 All rights reserved. The code is public so that you can read it, but it is not open
 source: please don't copy, change, publish or reuse it. See [LICENSE](LICENSE).
+
+The folder [`third-party`](third-party) holds the code of others, under their own
+licenses: [Astronomy Engine](third-party/astronomy) by Don Cross (MIT).
